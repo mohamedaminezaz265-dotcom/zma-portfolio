@@ -44,5 +44,24 @@
     "note": "Local-first detection and redaction for safer AI prompts.",
     "liveUrl": "",
     "githubUrl": ""
+  },
+  {
+    "id": "guess-01-number-challenge",
+    "name": "Guess the Number (1 — 100)",
+    "subtitle": "Algorithmic number-guessing challenge",
+    "category": "Game",
+    "year": "",
+    "description": "An interactive algorithmic number-guessing challenge game. Players read signals and refine estimates between 1 and 100 using dynamic target feedback, system radar calibration, and score tracking.",
+    "tech": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Custom Radar UI"
+    ],
+    "image": "assets/guess-number-atlas.jpg",
+    "imageAlt": "Cartographic radar display for the number-guessing challenge",
+    "active": true,
+    "liveUrl": "https://mohamedaminezaz265-dotcom.github.io/guess-01-number-challenge/",
+    "githubUrl": "https://github.com/mohamedaminezaz265-dotcom/guess-01-number-challenge"
   }
 ]
