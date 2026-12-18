@@ -10,7 +10,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
-    <script src="app.js" defer></script>
+    <script src="app.js?v=2" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -36,7 +36,7 @@
 
     <header class="mobile-header">
       <a class="mobile-brand" href="#home" aria-label="ZMA home">ZMA<span>.</span></a>
-      <span class="mobile-edition">FIELD INDEX / 01—02</span>
+      <span class="mobile-edition">FIELD INDEX / <span data-project-range>—</span></span>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav">
         <span>Index</span><span class="menu-toggle__icon" aria-hidden="true"><i></i><i></i></span>
       </button>
@@ -53,7 +53,7 @@
     <div class="page">
       <main id="main">
         <section class="hero page-section" id="home" aria-labelledby="hero-title">
-          <div class="hero-topline reveal"><span>MOHAMED AMINE / WEB DEVELOPER IN TRAINING</span><span>FIELD NOTES <b>01—02</b></span></div>
+          <div class="hero-topline reveal"><span>MOHAMED AMINE / WEB DEVELOPER IN TRAINING</span><span>FIELD NOTES <b data-project-range>—</b></span></div>
           <div class="hero-layout">
             <div class="hero-copy reveal">
               <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true">✳</span> Aspiring Web Developer <span class="slash">/</span> Tangier, Morocco</p>
@@ -122,7 +122,7 @@
         </section>
 
         <section class="projects page-section" id="projects" aria-labelledby="projects-title">
-          <div class="section-head reveal"><span class="section-number">03</span><span class="section-label">Selected work</span><span class="section-rule"></span><span class="section-side">PROJECT INDEX / 02</span></div>
+          <div class="section-head reveal"><span class="section-number">03</span><span class="section-label">Selected work</span><span class="section-rule"></span><span class="section-side">PROJECT INDEX / <span data-project-count>—</span></span></div>
           <div class="projects-intro reveal"><div><p class="eyebrow">Projects, studies &amp; experiments</p><h2 id="projects-title">An index of<br /><em>things made.</em></h2></div><p>Each project is a new coordinate: a problem to understand, a system to shape, a detail to get right.</p></div>
           <div class="project-toolbar"><div class="project-filters" role="group" aria-label="Filter project index" id="project-filters"></div><p class="project-status" id="project-status" aria-live="polite">Reading the index…</p></div>
           <div class="project-list" id="project-grid" aria-live="polite"></div>

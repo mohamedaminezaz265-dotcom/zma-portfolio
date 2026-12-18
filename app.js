@@ -14,6 +14,18 @@ let dialogTrigger = null;
 let revealObserver;
 let scrollFrame = 0;
 
+function formatIndex(number) {
+  return String(number).padStart(2, "0");
+}
+
+function updateProjectLabels() {
+  const count = formatIndex(projects.length);
+  document.querySelectorAll("[data-project-count]").forEach((label) => { label.textContent = count; });
+  document.querySelectorAll("[data-project-range]").forEach((label) => {
+    label.textContent = (projects.length ? "01" : "00") + "—" + count;
+  });
+}
+
 document.querySelector("#year").textContent = new Date().getFullYear();
 
 // Trace the index rail as the reader moves through the folio.
@@ -210,7 +222,7 @@ function projectEntry(project) {
 function renderProjects() {
   const visible = projects.filter((project) => activeFilter === "All" || project.category === activeFilter);
   projectList.replaceChildren(...visible.map(projectEntry));
-  projectStatus.textContent = String(visible.length).padStart(2, "0") + " entries / " + (activeFilter === "All" ? "All collections" : activeFilter);
+  projectStatus.textContent = formatIndex(visible.length) + " entries / " + (activeFilter === "All" ? "All collections" : activeFilter);
   observeReveals(projectList);
   requestPositionUpdate();
 }
@@ -258,14 +270,15 @@ projectDialog.addEventListener("close", () => {
   if (dialogTrigger && dialogTrigger.isConnected) dialogTrigger.focus();
 });
 
-fetch("data/projets.json")
+fetch("data/projets.json", { cache: "no-cache" })
   .then((response) => {
     if (!response.ok) throw new Error("Could not load project index");
     return response.json();
   })
   .then((data) => {
     if (!Array.isArray(data)) throw new Error("Invalid project index");
-    projects = data.filter((project) => project && typeof project.name === "string");
+    projects = data.filter((project) => project && project.active === true && typeof project.name === "string");
+    updateProjectLabels();
     renderFilters();
     renderProjects();
   })

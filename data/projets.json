@@ -1,6 +1,7 @@
 [
   {
     "id": "worldguide",
+    "active": true,
     "name": "WorldGuide",
     "subtitle": "AI travel companion",
     "category": "Travel",
@@ -26,6 +27,7 @@
   },
   {
     "id": "silent-redact",
+    "active": true,
     "name": "Silent Redact",
     "subtitle": "Privacy guard for AI workflows",
     "category": "Privacy",
