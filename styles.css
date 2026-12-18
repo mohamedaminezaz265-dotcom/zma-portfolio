@@ -38,6 +38,22 @@ button, a { -webkit-tap-highlight-color: transparent; }
 }
 .skip-link:focus { transform: translateY(0); }
 
+.work-shortcut { display: none; }
+@media (max-width: 768px) {
+  .work-shortcut {
+    position: fixed; right: max(20px, env(safe-area-inset-right)); bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+    z-index: 30; display: inline-flex; align-items: center; gap: .55rem; min-height: 44px;
+    padding: .55rem .9rem; border: 1px solid var(--cobalt-dark); border-radius: 2rem;
+    background: var(--cobalt-dark); color: var(--paper-light); box-shadow: 0 3px 10px rgba(23, 43, 82, .22);
+    font: 500 .75rem var(--mono); text-transform: uppercase; letter-spacing: .06em;
+    transition: transform .2s ease, background .2s ease;
+  }
+  .work-shortcut[hidden] { display: none; }
+  .work-shortcut:hover { background: var(--cobalt); transform: translateY(-2px); }
+  .work-shortcut:active { transform: scale(.96); }
+  .work-shortcut:focus-visible { outline: 2px solid var(--red); outline-offset: 4px; }
+}
+
 /* The index rail doubles as the page's route map. */
 .index-rail {
   display: none; position: fixed; inset: 0 auto 0 0; z-index: 20; width: var(--rail);
@@ -323,6 +339,7 @@ h2 { margin-bottom: 1.6rem; font-size: clamp(3rem, 7.8vw, 7rem); }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  .work-shortcut:hover, .work-shortcut:active { transform: none; }
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   .motion-ready .reveal { opacity: 1; transform: none; }
   .motion-ready .map-route { stroke-dasharray: none; }

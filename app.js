@@ -14,6 +14,15 @@ let dialogTrigger = null;
 let revealObserver;
 let scrollFrame = 0;
 
+// Keep the shortcut clear of project content while Work is on screen.
+const workShortcut = document.querySelector(".work-shortcut");
+if (workShortcut && "IntersectionObserver" in window) {
+  const workObserver = new IntersectionObserver(([entry]) => {
+    workShortcut.hidden = entry.isIntersecting;
+  });
+  workObserver.observe(document.querySelector("#projects"));
+}
+
 function formatIndex(number) {
   return String(number).padStart(2, "0");
 }
