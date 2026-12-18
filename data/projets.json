@@ -1,0 +1,48 @@
+[
+  {
+    "id": "worldguide",
+    "name": "WorldGuide",
+    "subtitle": "AI travel companion",
+    "category": "Travel",
+    "year": "",
+    "description": "An AI-powered personalized travel itinerary web application that helps users plan trips and discover destinations with smart recommendations, interactive maps, and curated travel experiences.",
+    "detail": "WorldGuide brings destination discovery and itinerary planning together. It uses personalized recommendations, interactive maps, and curated experiences to help travelers shape a trip around what matters to them.",
+    "tech": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Gemini API",
+      "Zod",
+      "Prisma ORM",
+      "PostgreSQL",
+      "Leaflet"
+    ],
+    "image": "worldguide-atlas.jpeg",
+    "imageAlt": "WorldGuide illustrated travel atlas of the Mediterranean",
+    "visualTheme": "travel",
+    "note": "Personalized trip planning, from the first idea to the map.",
+    "liveUrl": "https://worldguide.vercel.app",
+    "githubUrl": ""
+  },
+  {
+    "id": "silent-redact",
+    "name": "Silent Redact",
+    "subtitle": "Privacy guard for AI workflows",
+    "category": "Privacy",
+    "year": "",
+    "description": "A local-first privacy Chrome extension and CLI guard built for companies, employees, and developers to detect and redact sensitive or confidential data (such as API keys, customer info, and secrets) before sending prompts to AI chat tools, with Free (L1/L2) and Pro (L3/L4) tiers and RTL support.",
+    "detail": "Silent Redact checks prompts locally for secrets, customer information, and other sensitive content before they reach AI chat tools. Its extension and CLI are designed around privacy, with tiered protection and multilingual, right-to-left support.",
+    "tech": [
+      "TypeScript",
+      "Chrome Extensions API",
+      "Node.js",
+      "Ed25519 Licensing"
+    ],
+    "image": "silent-redact.jpeg",
+    "imageAlt": "Silent Redact green and cyan emblem",
+    "visualTheme": "redact",
+    "note": "Local-first detection and redaction for safer AI prompts.",
+    "liveUrl": "",
+    "githubUrl": ""
+  }
+]
